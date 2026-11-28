@@ -114,13 +114,13 @@ sqlite3 data/processed/telco.db < sql/01_kpis.sql
 
 ## Power BI Dashboard
 
-The `.pbix` file is not included — this project was built in a Linux sandbox
-without Power BI Desktop. `docs/powerbi_build_guide.md` gives an exact
-page-by-page build spec (visuals, fields, titles, color coding) using the
-CSVs in `outputs/powerbi_exports/`; see `docs/decisions.md` for the full
-rationale. Everything else in the five-page spec (Executive Overview,
-Customer Intelligence, Churn Analytics, Revenue Analytics, Business
-Recommendations) is fully specified and ready to assemble.
+### Power BI Dashboard
+
+The interactive Power BI dashboard is included in the repository.
+
+**File:** `powerbi/telco_dashboard.pbix`
+
+Download the file and open it using Microsoft Power BI Desktop.
 
 ## Status
 
