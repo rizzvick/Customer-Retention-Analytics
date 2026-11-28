@@ -128,6 +128,30 @@ All 9 milestones complete except the manual Power BI Desktop build step
 (exports and build guide are ready; the `.pbix` itself requires opening
 Power BI Desktop locally).
 
+## Dashboard Screenshots
+
+The following screenshots showcase the Power BI dashboard and key insights from the Customer Retention Analytics project.
+
+### 1. Customer Retention Dashboard
+
+![Customer Retention Dashboard](powerbi/Screenshot%202026-08-01%20004411.png)
+
+### 2. Customer Churn Analysis
+
+![Customer Churn Analysis](powerbi/Screenshot%202026-08-01%20004426.png)
+
+### 3. Customer Segmentation
+
+![Customer Segmentation](powerbi/Screenshot%202026-08-01%20004439.png)
+
+### 4. Revenue and Risk Analysis
+
+![Revenue and Risk Analysis](powerbi/Screenshot%202026-08-01%20004532.png)
+
+### 5. Business Insights
+
+![Business Insights](powerbi/Screenshot%202026-08-01%20004542.png)
+
 ## Key Docs
 
 - [Data Dictionary](docs/data_dictionary.md)
